@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pdfminer.six
+pytesseract
+pdf2image
+pillow
+pandas
+openpyxl
+xlrd
+python-docx
+docx2txt

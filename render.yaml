@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: doc-extractor
+    env: docker
+    plan: starter
+    region: oregon
+    autoDeploy: true
+    healthCheckPath: /healthz
+    envVars:
+      - key: API_KEY
+        generateValue: true
+      - key: MIN_PDF_TEXT_CHARS
+        value: "100"
+      - key: MAX_PAGES_OCR
+        value: "5"
